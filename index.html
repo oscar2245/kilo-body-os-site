@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KILO — Body OS | جسمك ليه نظام</title>
+<meta name="description" content="برنامج تمارين بيت بالعربي. 10 دقايق في اليوم: تمرين، أكل، مية، وتشيك إن. أول مستويين مجاناً، والكامل 100 جنيه مرة واحدة.">
+<meta name="theme-color" content="#08090B">
+<meta property="og:title" content="KILO — Body OS | جسمك ليه نظام">
+<meta property="og:description" content="10 دقايق في اليوم: كاليستانكس وثبات، أكل، مية، وتشيك إن. وأفاتار بيكبر معاك بالتزامك الحقيقي.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="kilo-logo.svg">
+<link rel="icon" href="kilo-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500&family=Inter:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="h"><div class="w"><img class="lg" alt="KILO Body Operating System" src="kilo-logo.svg"><span class="pv">معاينة — غير منشور</span><nav><a href="#lab">الأفاتار</a><a href="#train">التمرين</a><a href="#shop">الكوينز</a><a href="#price">السعر</a></nav></div></header>
+<main>
+<div class="w hero">
+<div><h1>جسمك ليه نظام.<br>ابدأ تشغّله كل يوم.</h1>
+<p>10 دقايق في اليوم: كاليستانكس وتمارين ثبات (أيزومترك)، أكل، مية، وتشيك إن. وأفاتار بيكبر معاك بالتزامك الحقيقي.</p>
+<a class="bt" href="#price">ابدأ رحلتك مجاناً</a></div>
+<div class="pn"><h3>جرّب لوحة الحالة: علّم بنود يومك واملا الجسم <small>Status</small></h3>
+<div class="top"><div class="sil"><canvas id="st3" role="img" aria-label="الجسم بيتملي طاقة" width="124" height="226"></canvas><svg id="sil" viewBox="0 -30 200 440" role="img" aria-label="سيلويت الطاقة" style="display:none"></svg><div class="pc" id="pc">0%</div></div>
+<div class="bars">
+<div class="bi">التمرين <small>Workout</small><div class="bar"><i id="bt" style="width: 0%;"></i></div></div>
+<div class="bi">الوقود <small>Fuel</small><div class="bar"><i id="bf" style="width: 0%;"></i></div></div>
+<div class="bi">المية <small>Water</small><div class="bar"><i id="bw" style="width: 0%;"></i></div></div>
+<div class="bi">التشيك إن <small>Check-in</small><div class="bar"><i id="bc" style="width: 0%;"></i></div></div>
+</div></div>
+<div id="ls"><label><input type="checkbox" data-i="0">مية الصبح</label><label><input type="checkbox" data-i="1">فطار</label><label><input type="checkbox" data-i="2">تمرين</label><label><input type="checkbox" data-i="3">مية بعد التمرين</label><label><input type="checkbox" data-i="4">غدا</label><label><input type="checkbox" data-i="5">مشي 10 دقايق</label><label><input type="checkbox" data-i="6">مية العصر</label><label><input type="checkbox" data-i="7">عشا</label><label><input type="checkbox" data-i="8">إطالة</label><label><input type="checkbox" data-i="9">تشيك إن الليل</label></div>
+<button class="bt gd" id="cl" disabled="">كمّل لحد 100%</button>
+<div class="cn" id="cn">رصيدك: 0 كوين</div></div>
+</div>
+
+<section id="lab"><div class="w two">
+<div class="st"><div class="ldr" id="ldr" aria-hidden="true"><i></i></div><canvas id="av3" tabindex="0" role="img" aria-label="أفاتار KILO ثلاثي الأبعاد، اسحب أو استخدم الأسهم لتدويره" width="486" height="419"></canvas><small id="ht">اسحب الأفاتار علشان تلفه</small><svg id="av" viewBox="0 -30 200 440" role="img" aria-label="أفاتار KILO" style="display:none"><g id="lp"><g id="ag"></g></g></svg></div>
+<div class="ct"><div><h2>أفاتارك بيكبر معاك</h2><p>شكّله على مزاجك، وبعدين قياسك الأسبوعي هو اللي يحرّكه. سقفه تقدمك إنت، فمفيش حد يشتري جسم أحسن من جسمه.</p></div>
+<label>الطول<b class="n">175 سم</b><input type="range" data-k="ht" min="160" max="195" step="1" value="175"></label>
+<label>الكتف<b class="n">48 سم</b><input type="range" data-k="sh" min="40" max="56" step="0.5" value="48"></label>
+<label>العرض<b class="n">36 سم</b><input type="range" data-k="w" min="31" max="45" step="0.5" value="36"></label>
+<label>البطن<b class="n">93.5 سم</b><input type="range" data-k="b" min="72" max="108" step="0.5" value="93.5"></label>
+
+
+<div><h3>الحركة</h3><div class="row"><button class="ch" data-lp="breathe" aria-pressed="true">بيتنفس</button><button class="ch" data-lp="train" aria-pressed="false">بيتمرن</button><button class="ch" data-lp="walk" aria-pressed="false">بيمشي</button></div></div>
+<button class="bt" id="wk">ابعت قياس الأسبوع</button>
+<p class="say" id="sy" aria-live="polite">الشكل بيتحرك مع قياسك الحقيقي بس، مش مع الكوينز.</p></div>
+</div></section>
+
+<section id="train"><div class="w two">
+<div><h2>10 دقايق: حركة وثبات</h2>
+<p>كاليستانكس بوزن جسمك، وأيزومترك: تثبّت وضعية وتعدّ. ملتزم كل يوم، التمارين تعلى. مش ملتزم، تفضل ثابتة.</p>
+<div class="lv" id="lv"><i class="on" style="height:28px"></i><i class="on" style="height:35px"></i><i class="" style="height:42px"></i><i class="" style="height:49px"></i><i class="" style="height:56px"></i><i class="" style="height:63px"></i><i class="" style="height:70px"></i><i class="" style="height:77px"></i><i class="" style="height:84px"></i><i class="" style="height:91px"></i><i class="" style="height:98px"></i><i class="" style="height:105px"></i></div>
+<p>12 مستوى: Easy 1 و Easy 2 مجانيين، والباقي من Medium لحد Hard بالاشتراك.</p>
+<div class="row" style="margin:20px 0 8px"><button class="ch" data-b="0" aria-pressed="true">مشترك</button><button class="ch" data-b="1" aria-pressed="false">رجالي</button><button class="ch" data-b="2" aria-pressed="false">نسائي</button></div>
+<p id="bp">تمارين مش مربوطة بفرع معين، وبتتعرض للكل. الفرع بيتحدد من الجنس والهدف والإصابة، مش من الجنس لوحده.</p></div>
+<div class="pn hd"><h3>جرّب ثبات 20 ثانية</h3>
+<div class="row"><button class="ch" data-h="0" aria-pressed="true">بلانك</button><button class="ch" data-h="1" aria-pressed="false">كرسي على الحيط</button><button class="ch" data-h="2" aria-pressed="false">هولد الضغط</button></div>
+<svg width="140" height="140" viewBox="0 0 120 120" role="img" aria-label="عداد الثبات"><circle cx="60" cy="60" r="54" fill="none" stroke="#3a3d44" stroke-width="8"></circle><circle id="rf" cx="60" cy="60" r="54" style="stroke-dashoffset: 339.3;"></circle><text id="rt" x="60" y="72" text-anchor="middle" fill="#fff" font-size="34" font-family="Inter,sans-serif" font-weight="500">20</text></svg>
+<button class="bt" id="hb">ابدأ الثبات</button>
+<p id="hm" aria-live="polite">لما تخلص، بند التمرين بيتعلّم في لوحة الحالة فوق.</p></div>
+</div></section>
+
+<section id="shop"><div class="w">
+<h2>الكوينز للشكل، مش للنتيجة</h2>
+<p>بتكسبها من التزامك الحقيقي: تمرين، مية، تشيك إن، ستريك، وأصحاب. وتصرفها على لبس وإكسسوارات وألوان لأفاتارك.</p>
+<div class="tiers">
+<div class="cd"><h3>سريع</h3><b>100 – 150</b><p>3–4 أيام التزام</p></div>
+<div class="cd"><h3>هدف</h3><b>400 – 600</b><p>2–3 أسابيع</p></div>
+<div class="cd"><h3>مكانة</h3><b>1,200 – 1,500</b><p>5–6 أسابيع</p></div>
+<div class="cd rare"><h3>نادر</h3><b>3,000 – 4,000</b><p>حوالي 3 شهور</p></div></div>
+<ul class="ru"><li>مفيش باقات كوينز بفلوس. الكوينز بتتكسب بالتزام بس.</li><li>الكوينز ديكور بس: مفيش جسم بيتحسن بيها.</li><li>اللبس بتشتريه مرة، والمقاس بيتظبط لوحده لو جسمك اتغير.</li><li>ادعي صاحبك: 200 كوين معلّقة بتتحول لمتاحة لما يخلص أول 3 تمارين.</li></ul>
+</div></section>
+
+<section id="price"><div class="w">
+<h2>ابدأ مجاناً</h2><p>من 16 سنة وطالع، ومفيش حد أقصى للسن.</p>
+<div class="tiers" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+<div class="cd"><h3>مجاني</h3><em>0</em><p>Easy 1 و Easy 2 مدى الحياة.</p></div>
+<div class="cd"><h3>الكامل</h3><em><span id="px">100</span></em> جنيه<p>12 مستوى، دفعة واحدة مدى الحياة. مفيش شهري ولا سنوي.</p><p style="margin-top:8px;color:var(--m);font-size:14px">السعر ده اقتراح لسه محتاج تأكيد من صاحب المشروع.</p></div></div>
+<p>التسجيل لسه مقفول. دي صفحة معاينة.</p>
+</div></section>
+</main>
+<footer><div class="w"><img class="lg" alt="KILO" src="kilo-logo.svg"><p>KILO بيعرض تمارين وتغذية عامة، ومش بديل عن دكتور ومش أداة تشخيص أو علاج. لو حسيت بوجع أو دوخة أو تعب، كلّم دكتور فوراً.</p></div></footer>
+</body>
+</html>
